@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | G.T.B CO-EDU SR. SEC. SCHOOL</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#f4f6fb;color:#222}
+
+    /* ===== NAVBAR ===== */
+    header{
+      background:#0b3c5d;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+    header h1{color:#fff;font-size:22px}
+    nav a{
+      color:#fff;
+      margin-left:20px;
+      text-decoration:none;
+      font-weight:500;
+      position:relative;
+    }
+    nav a::after{
+      content:'';
+      width:0;
+      height:2px;
+      background:#ffd700;
+      position:absolute;
+      left:0;bottom:-5px;
+      transition:.3s;
+    }
+    nav a:hover::after{width:100%}
+
+    /* ===== PAGE HEADER ===== */
+    .page-header{
+      background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1') center/cover no-repeat;
+      color:#fff;
+      padding:80px 40px;
+      text-align:center;
+    }
+    .page-header h2{font-size:42px;margin-bottom:10px}
+
+    section{padding:60px 40px}
+    .title{text-align:center;margin-bottom:40px}
+    .title h2{font-size:32px;color:#0b3c5d}
+
+    /* ===== CONTENT ===== */
+    .content{
+      max-width:1100px;
+      margin:auto;
+      line-height:1.8;
+      font-size:16px;
+    }
+
+    /* ===== CARDS ===== */
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+    .card{
+      background:#fff;
+      padding:30px;
+      border-radius:15px;
+      box-shadow:0 10px 25px rgba(0,0,0,.1);
+    }
+    .card h3{color:#0b3c5d;margin-bottom:10px}
+
+    /* ===== PRINCIPAL ===== */
+    .principal{
+      display:flex;
+      flex-wrap:wrap;
+      gap:30px;
+      align-items:center;
+      max-width:1100px;
+      margin:auto;
+    }
+    .principal img{
+      width:260px;
+      border-radius:15px;
+      box-shadow:0 10px 25px rgba(0,0,0,.15);
+    }
+
+    /* ===== FOOTER ===== */
+    footer{
+      background:#021c2d;
+      color:#fff;
+      text-align:center;
+      padding:30px 15px;
+      margin-top:60px;
+    }
+  </style>
+</head>
+<body>
+
+
+<header>
+  <a href="index.html" style="text-decoration:none">
+    <h1>G.T.B CO-EDU SR. SEC. SCHOOL</h1>
+  </a>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="academics.html">Academics</a>
+    <a href="admission.html">Admissions</a>
+    <a href="teachers.html">teachers</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="page-header">
+  <h2>About Our School</h2>
+  <p>Shaping Young Minds for a Better Tomorrow</p>
+</div>
+
+<section>
+  <div class="title"><h2>Who We Are</h2></div>
+  <div class="content">
+    <p>
+      G.T.B CO-EDU SR. SEC. SCHOOL is a prestigious educational institution committed to providing quality education in a disciplined and nurturing environment. Our school focuses on academic excellence, moral values, and all-round development of students.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="title"><h2>Our Vision & Mission</h2></div>
+  <div class="cards">
+    <div class="card">
+      <h3>Our Vision</h3>
+      <p>To create responsible citizens with strong values, knowledge, and confidence to face future challenges.</p>
+    </div>
+    <div class="card">
+      <h3>Our Mission</h3>
+      <p>To provide a supportive learning environment that encourages innovation, discipline, and holistic growth.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="title"><h2>Principal's Message</h2></div>
+  <div class="principal">
+    <img src="https://images.unsplash.com/photo-1603415526960-f7e0328f7b2b" alt="Principal" />
+    <div>
+      <p>
+        Welcome to G.T.B CO-EDU SR. SEC. SCHOOL. Our aim is to nurture young minds with knowledge, discipline, and values. We believe every child is unique and capable of achieving excellence with the right guidance.
+      </p>
+      <p><strong>— Principal</strong></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 G.T.B CO-EDU SR. SEC. SCHOOL | Designed Professionally</p>
+</footer>
+
+</body>
+</html>
